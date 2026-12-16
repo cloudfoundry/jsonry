@@ -3,7 +3,7 @@ module code.cloudfoundry.org/jsonry
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.36.0
+	github.com/onsi/ginkgo/v2 v2.37.0
 	github.com/onsi/gomega v1.45.0
 	honnef.co/go/tools v0.8.2
 )
